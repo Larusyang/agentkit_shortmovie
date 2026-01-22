@@ -1,0 +1,25 @@
+# 短剧自动生成 Agent 配置文件
+
+model:
+  # Agent LLM 配置
+  agent:
+    provider: openai
+    name: doubao-seed-1-6-250615
+    api_base: https://ark.cn-beijing.volces.com/api/v3/
+    api_key:  # 在 .env 中配置 MODEL_AGENT_API_KEY
+  
+  # 视频生成模型配置
+  video:
+    name: doubao-seedance-1-5-pro-251215
+    api_base: https://ark.cn-beijing.volces.com/api/v3/
+    api_key:  # 在 .env 中配置 MODEL_VIDEO_API_KEY
+  
+  # 图片生成模型配置
+  image:
+    name: doubao-seedream-4-0-250828
+    api_base: https://ark.cn-beijing.volces.com/api/v3/
+    api_key:  # 在 .env 中配置 MODEL_IMAGE_API_KEY
+
+# 日志配置
+logging:
+  level: INFO
